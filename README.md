@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Anas Khaled 👋
 
-<!--
-**anaskhaled-dev/anaskhaled-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Engineer** — building toward AI infrastructure.
 
-Here are some ideas to get you started:
+Based in Saudi Arabia 🇸🇦
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+___
+
+### What I'm doing
+
+I'm learning Python and data engineering from the ground up, with a clear target: **data pipelines → cloud → AI infrastructure.**
+
+Everything I build while learning lives here, including the rough early stuff. I'd rather show the real path than a polished fake one.
+
+___
+
+### Currently learning
+
+**Python** · core language, OOP, testing with pytest
+
+**SQL & PostgreSQL** · queries, joins, window functions
+
+**Git & GitHub** · version control and collaboration
+
+___
+
+### Next up
+
+FastAPI · Docker · Airflow · dbt · AWS
+
+___
+
+### Goals for 2026
+
+☐ Ship 12 Python projects, one per month
+
+☐ Reach solid SQL fluency
+
+☐ Make my first open source contribution
+
+☐ Earn an AWS or Azure cloud certification
+
+___
+
+📫 **Reach me:** anas.khaled1423@gmail.com
+
+_Learning in public. Every commit is a day I showed up._
