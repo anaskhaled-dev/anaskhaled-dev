@@ -1,47 +1,39 @@
-# Hi, I'm Anas Khaled 👋
+# Hi, I'm Anas Khaled
 
-**Aspiring Data Engineer** — building toward AI infrastructure.
+**Front-End Developer** based in Saudi Arabia, focused on building clean, responsive web interfaces with React and TypeScript.
 
-Based in Saudi Arabia 🇸🇦
+I am open to junior and entry-level Front-End Developer, React Developer, and remote roles that welcome people based in Saudi Arabia.
 
-___
+---
 
-### What I'm doing
+### Tech stack
 
-I'm learning Python and data engineering from the ground up, with a clear target: **data pipelines → cloud → AI infrastructure.**
+HTML5 · CSS3 · JavaScript · TypeScript · React · Tailwind CSS · Vite · Framer Motion · React Router · Git · GitHub Actions · ESLint · Prettier
 
-Everything I build while learning lives here, including the rough early stuff. I'd rather show the real path than a polished fake one.
+**Currently learning:** Angular (nearly finished) and Node.js
 
-___
+---
 
-### Currently learning
+### Featured projects
 
-**Python** · core language, OOP, testing with pytest
+**Brewlane Coffee** — a specialty coffee shop web app built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion. It includes a 12-drink menu with filters, search, and favorites; a live drink customizer; a persistent cart and checkout flow; and offline / slow-network handling.
 
-**SQL & PostgreSQL** · queries, joins, window functions
+- [Live demo](https://anaskhaled-dev.github.io/brewlane-coffee)
+- [Source code](https://github.com/anaskhaled-dev/brewlane-coffee)
 
-**Git & GitHub** · version control and collaboration
+**Saa'a / ساعة** — a bilingual (Arabic / English) luxury watch landing page built with vanilla HTML, CSS, and JavaScript.
 
-___
+- [Live demo](https://anaskhaled-dev.github.io/watch-store)
+- [Source code](https://github.com/anaskhaled-dev/watch-store)
 
-### Next up
+**VELOX / Phantom VIII** — a sneaker product landing page built with vanilla HTML, CSS, and JavaScript, including a scroll-driven colorway switcher. Design inspired by a Pinterest concept.
 
-FastAPI · Docker · Airflow · dbt · AWS
+- [Source code](https://github.com/anaskhaled-dev/--------------)
 
-___
+**Fresh / فريش** — a bilingual (Arabic / English) juice brand landing page built with vanilla HTML, CSS, and JavaScript.
 
-### Goals for 2026
+- [Source code](https://github.com/anaskhaled-dev/new-project)
 
-☐ Ship 12 Python projects, one per month
-
-☐ Reach solid SQL fluency
-
-☐ Make my first open source contribution
-
-☐ Earn an AWS or Azure cloud certification
-
-___
+---
 
 📫 **Reach me:** anas.khaled1423@gmail.com
-
-_Learning in public. Every commit is a day I showed up._
