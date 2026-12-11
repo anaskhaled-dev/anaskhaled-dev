@@ -1,39 +1,35 @@
 # Hi, I'm Anas Khaled
 
-**Front-End Developer** based in Saudi Arabia, focused on building clean, responsive web interfaces with React and TypeScript.
+**Front-End Developer** in Riyadh, Saudi Arabia. I build fast, responsive web interfaces with React and TypeScript, and I specialise in **Arabic/English (RTL/LTR)** layouts.
 
-I am open to junior and entry-level Front-End Developer, React Developer, and remote roles that welcome people based in Saudi Arabia.
+Open to junior front-end roles: remote, on-site in Saudi Arabia and the Gulf, or with relocation.
 
----
-
-### Tech stack
-
-HTML5 · CSS3 · JavaScript · TypeScript · React · Tailwind CSS · Vite · Framer Motion · React Router · Git · GitHub Actions · ESLint · Prettier
-
-**Currently learning:** Angular (nearly finished) and Node.js
+🌐 [Portfolio](https://anaskhaled-dev.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/anas-khaled-a99a25394/) · 📫 anas.khaled1423@gmail.com
 
 ---
 
 ### Featured projects
 
-**Brewlane Coffee** — a specialty coffee shop web app built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion. It includes a 12-drink menu with filters, search, and favorites; a live drink customizer; a persistent cart and checkout flow; and offline / slow-network handling.
+**[Brewlane Coffee](https://github.com/anaskhaled-dev/brewlane-coffee)** · React 19, TypeScript, Tailwind CSS, Vite  
+A coffee shop ordering app: menu filters, debounced search and favourites, a live drink customiser with real-time pricing, a persistent cart with promo-code checkout, and handling for slow or dropped connections.  
+[Live demo](https://anaskhaled-dev.github.io/brewlane-coffee/) · [Code](https://github.com/anaskhaled-dev/brewlane-coffee)
 
-- [Live demo](https://anaskhaled-dev.github.io/brewlane-coffee)
-- [Source code](https://github.com/anaskhaled-dev/brewlane-coffee)
+**[Saa'a / ساعة](https://github.com/anaskhaled-dev/watch-store)** · HTML, CSS, JavaScript  
+A bilingual luxury watch landing page with full RTL/LTR switching and a saved language preference.  
+[Live demo](https://anaskhaled-dev.github.io/watch-store/) · [Code](https://github.com/anaskhaled-dev/watch-store)
 
-**Saa'a / ساعة** — a bilingual (Arabic / English) luxury watch landing page built with vanilla HTML, CSS, and JavaScript.
+**[Fresh / فريش](https://github.com/anaskhaled-dev/fresh-juice-landing)** · HTML, CSS, JavaScript  
+A bilingual juice brand landing page with a hero slider, RTL/LTR toggle, keyboard and swipe navigation.  
+[Live demo](https://anaskhaled-dev.github.io/fresh-juice-landing/) · [Code](https://github.com/anaskhaled-dev/fresh-juice-landing)
 
-- [Live demo](https://anaskhaled-dev.github.io/watch-store)
-- [Source code](https://github.com/anaskhaled-dev/watch-store)
-
-**VELOX / Phantom VIII** — a sneaker product landing page built with vanilla HTML, CSS, and JavaScript, including a scroll-driven colorway switcher. Design inspired by a Pinterest concept.
-
-- [Source code](https://github.com/anaskhaled-dev/--------------)
-
-**Fresh / فريش** — a bilingual (Arabic / English) juice brand landing page built with vanilla HTML, CSS, and JavaScript.
-
-- [Source code](https://github.com/anaskhaled-dev/new-project)
+**[VELOX / Phantom VIII](https://github.com/anaskhaled-dev/velox-sneaker-landing)** · HTML, CSS, JavaScript  
+A sneaker product landing page with a scroll-driven colorway switcher (design inspired by a Pinterest concept).  
+[Live demo](https://anaskhaled-dev.github.io/velox-sneaker-landing/) · [Code](https://github.com/anaskhaled-dev/velox-sneaker-landing)
 
 ---
 
-📫 **Reach me:** anas.khaled1423@gmail.com
+### Tech stack
+
+**Front-end:** HTML5 · CSS3 · JavaScript (ES6+) · TypeScript · React · React Router · Tailwind CSS · Framer Motion  
+**Tooling:** Git · GitHub Actions · Vite · ESLint · Prettier · Chrome DevTools  
+**Currently learning:** Angular · Next.js · testing with Jest and React Testing Library
